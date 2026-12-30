@@ -1,0 +1,14 @@
+{
+  "run_id": "RUN-1798612094163",
+  "batch_id": "BATCH-20261230-001",
+  "accepted_count": 114982,
+  "rejected_count": 1010,
+  "duplicate_count": 983,
+  "late_count": 1364,
+  "impossible_lifecycle_trips": 8,
+  "reconciliation_gate_status": "PASS",
+  "trusted_revenue_published": true,
+  "orphan_payment_pct": 0.34,
+  "duplicate_payment_pct": 0.63,
+  "unreconciled_amount_pct": 1.32
+}

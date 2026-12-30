@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "citypulse://contracts/trip_event/v1",
+  "title": "CityPulse Trip Lifecycle Event Contract",
+  "description": "JSON Schema data contract for trip booking and status transition events (Mission A & D).",
+  "contract_version": "1.0.0",
+  "supported_schema_versions": ["1.0", "1.1"],
+  "type": "object",
+  "required": [
+    "event_id",
+    "trip_id",
+    "booking_id",
+    "rider_id",
+    "driver_id",
+    "vehicle_id",
+    "pickup_zone",
+    "drop_zone",
+    "event_type",
+    "event_time"
+  ],
+  "properties": {
+    "event_id": { "type": "string", "pattern": "^(EVT|TRP-EVT)-[A-Z0-9-]+$" },
+    "trip_id": { "type": "string", "pattern": "^TRP-[A-Z0-9-]+$" },
+    "booking_id": { "type": "string", "pattern": "^BKG-[A-Z0-9-]+$" },
+    "rider_id": { "type": "string", "pattern": "^RDR-[0-9]{4,7}$" },
+    "driver_id": { "type": "string", "pattern": "^DRV-[0-9]{4,6}$" },
+    "vehicle_id": { "type": "string", "pattern": "^VEH-[0-9]{4,6}$" },
+    "pickup_zone": { "type": "string", "enum": ["ZONE_CENTRAL", "ZONE_NORTH", "ZONE_SOUTH", "ZONE_EAST", "ZONE_WEST", "ZONE_AIRPORT", "ZONE_TECHPARK", "ZONE_HARBOR"] },
+    "drop_zone": { "type": "string", "enum": ["ZONE_CENTRAL", "ZONE_NORTH", "ZONE_SOUTH", "ZONE_EAST", "ZONE_WEST", "ZONE_AIRPORT", "ZONE_TECHPARK", "ZONE_HARBOR"] },
+    "booking_channel": { "type": "string", "enum": ["MOBILE_APP", "WEB", "KIOSK", "PARTNER_API"] },
+    "event_type": {
+      "type": "string",
+      "enum": ["BOOKED", "DRIVER_ASSIGNED", "ARRIVED", "STARTED", "COMPLETED", "CANCELLED"]
+    },
+    "event_time": { "type": "string", "format": "date-time" },
+    "publish_time": { "type": "string", "format": "date-time" },
+    "source_seq": { "type": "integer", "minimum": 1 },
+    "estimated_fare": { "type": "number", "minimum": 0, "maximum": 50000 },
+    "schema_version": { "type": "string", "enum": ["1.0", "1.1"] }
+  },
+  "lifecycle_transitions": {
+    "state_rank": {
+      "BOOKED": 1,
+      "DRIVER_ASSIGNED": 2,
+      "ARRIVED": 3,
+      "STARTED": 4,
+      "COMPLETED": 5,
+      "CANCELLED": 5
+    },
+    "impossible_patterns": [
+      "COMPLETED_BEFORE_STARTED",
+      "STARTED_BEFORE_BOOKED",
+      "CANCELLED_AFTER_COMPLETED",
+      "ARRIVED_AFTER_COMPLETED"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+config {
+  type: "incremental",
+  schema: "citypulse_mart",
+  name: "zone_demand_5min",
+  description: "5-minute event-time demand and GPS activity mart (Dataform Extension C).",
+  uniqueKey: ["window_start", "pickup_zone"],
+  bigquery: {
+    partitionBy: "DATE(window_start)",
+    clusterBy: ["pickup_zone"]
+  },
+  assertions: {
+    uniqueKey: ["window_start", "pickup_zone"],
+    nonNull: ["window_start", "pickup_zone", "trip_bookings"],
+    rowConditions: [
+      "trip_bookings >= 0",
+      "completed_trips <= trip_bookings",
+      "cancelled_trips <= trip_bookings"
+    ]
+  }
+}
+
+SELECT
+  TIMESTAMP_SECONDS(DIV(UNIX_SECONDS(booked_time), 300) * 300) AS window_start,
+  pickup_zone,
+  COUNT(*) AS trip_bookings,
+  COUNTIF(reconstructed_status = 'COMPLETED') AS completed_trips,
+  COUNTIF(reconstructed_status = 'CANCELLED') AS cancelled_trips
+FROM ${ref("trip_lifecycle")}
+${when(incremental(), `WHERE business_date >= DATE_SUB(CURRENT_DATE(), INTERVAL 2 DAY)`)}
+GROUP BY window_start, pickup_zone

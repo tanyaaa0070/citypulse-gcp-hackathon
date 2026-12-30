@@ -1,0 +1,607 @@
+{
+  "batch_id": "BATCH-20261230-001",
+  "run_id": "RUN-1798612094163",
+  "count": 1010,
+  "sample": [
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0000004",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0000004\",\"trip_id\":\"TRP-000002\",\"vehicle_id\":\"VEH-0541\",\"event_time\":\"2026-12-28T21:05:10.156Z\",\"publish_time\":\"2026-12-28T21:05:32.156Z\",\"latitude\":12.83737,\"longitude\":77.64436,\"speed_kmph\":-25.5,\"heading\":192,\"device_id\":\"DEV-0541\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0000130",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0000130\",\"trip_id\":\"TRP-000058\",\"vehicle_id\":\"VEH-0018\",\"event_time\":\"2026-12-30T10:04:57.358Z\",\"publish_time\":\"2026-12-30T10:06:30.358Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":33.07,\"heading\":145,\"device_id\":\"DEV-0018\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0000355",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0000355\",\"trip_id\":\"TRP-000159\",\"vehicle_id\":\"VEH-0163\",\"event_time\":\"2026-12-29T02:52:41.317Z\",\"publish_time\":\"2026-12-29T02:53:35.317Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":65.78,\"heading\":328,\"device_id\":\"DEV-0163\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0000379",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0000379\",\"trip_id\":\"TRP-000171\",\"vehicle_id\":\"VEH-0371\",\"event_time\":\"2026-12-30T01:38:19.743Z\",\"publish_time\":\"2026-12-30T01:38:21.743Z\",\"latitude\":12.96353,\"longitude\":77.74361,\"speed_kmph\":-25.5,\"heading\":209,\"device_id\":\"DEV-0371\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0000391",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0000391\",\"trip_id\":\"TRP-000176\",\"vehicle_id\":\"VEH-0093\",\"event_time\":\"2026-12-28T16:41:46.532Z\",\"publish_time\":\"2026-12-28T16:43:22.532Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":29.42,\"heading\":126,\"device_id\":\"DEV-0093\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0000408",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0000408\",\"trip_id\":\"TRP-000182\",\"vehicle_id\":\"VEH-0241\",\"event_time\":\"2026-12-28T10:11:07.547Z\",\"publish_time\":\"2026-12-28T10:12:52.547Z\",\"latitude\":12.93939,\"longitude\":77.69847,\"speed_kmph\":-25.5,\"heading\":209,\"device_id\":\"DEV-0241\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0000423",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0000423\",\"trip_id\":\"TRP-000189\",\"vehicle_id\":\"VEH-0301\",\"event_time\":\"2026-12-29T20:31:27.635Z\",\"publish_time\":\"2026-12-29T20:31:30.635Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":31.9,\"heading\":133,\"device_id\":\"DEV-0301\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0000429",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0000429\",\"trip_id\":\"TRP-000192\",\"vehicle_id\":\"VEH-0272\",\"event_time\":\"2026-12-29T21:59:52.243Z\",\"publish_time\":\"2026-12-29T22:00:37.243Z\",\"latitude\":12.97698,\"longitude\":77.74916,\"speed_kmph\":62.58,\"heading\":300,\"device_id\":\"DEV-0272\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0000489",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0000489\",\"trip_id\":\"TRP-000217\",\"vehicle_id\":\"VEH-0484\",\"event_time\":\"2026-12-28T10:35:20.274Z\",\"publish_time\":\"2026-12-28T10:36:25.274Z\",\"latitude\":12.97631,\"longitude\":77.50002,\"speed_kmph\":-25.5,\"heading\":140,\"device_id\":\"DEV-0484\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0000546",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0000546\",\"trip_id\":\"TRP-000241\",\"vehicle_id\":\"VEH-0180\",\"event_time\":\"2026-12-29T21:24:17.053Z\",\"publish_time\":\"2026-12-29T21:25:27.053Z\",\"latitude\":12.97716,\"longitude\":77.49518,\"speed_kmph\":25.2,\"heading\":257,\"device_id\":\"DEV-0180\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0000859",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0000859\",\"trip_id\":\"TRP-000379\",\"vehicle_id\":\"VEH-0310\",\"event_time\":\"2026-12-28T02:50:30.680Z\",\"publish_time\":\"2026-12-28T02:51:00.680Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":38.49,\"heading\":296,\"device_id\":\"DEV-0310\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0000889",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0000889\",\"trip_id\":\"TRP-000393\",\"vehicle_id\":\"VEH-0361\",\"event_time\":\"2026-12-28T23:41:31.600Z\",\"publish_time\":\"2026-12-28T23:42:45.600Z\",\"latitude\":12.96086,\"longitude\":77.7312,\"speed_kmph\":-25.5,\"heading\":352,\"device_id\":\"DEV-0361\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0000995",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0000995\",\"trip_id\":\"TRP-000444\",\"vehicle_id\":\"VEH-0397\",\"event_time\":\"2026-12-28T11:40:29.226Z\",\"publish_time\":\"2026-12-28T12:39:58.226Z\",\"latitude\":12.96657,\"longitude\":77.59421,\"speed_kmph\":31.03,\"heading\":175,\"device_id\":\"DEV-0397\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0001015",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0001015\",\"trip_id\":\"TRP-000452\",\"vehicle_id\":\"VEH-0239\",\"event_time\":\"2026-12-29T01:52:22.298Z\",\"publish_time\":\"2026-12-29T01:53:43.298Z\",\"latitude\":12.96772,\"longitude\":77.59986,\"speed_kmph\":-25.5,\"heading\":77,\"device_id\":\"DEV-0239\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0001016",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0001016\",\"trip_id\":\"TRP-000453\",\"vehicle_id\":\"VEH-0032\",\"event_time\":\"2026-12-30T10:57:42.578Z\",\"publish_time\":\"2026-12-30T10:58:47.578Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":66.91,\"heading\":109,\"device_id\":\"DEV-0032\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0001090",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0001090\",\"trip_id\":\"TRP-000488\",\"vehicle_id\":\"VEH-0049\",\"event_time\":\"2026-12-30T09:54:46.581Z\",\"publish_time\":\"2026-12-30T09:55:41.581Z\",\"latitude\":12.97191,\"longitude\":77.59429,\"speed_kmph\":58.8,\"heading\":88,\"device_id\":\"DEV-0049\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0001236",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0001236\",\"trip_id\":\"TRP-000555\",\"vehicle_id\":\"VEH-0204\",\"event_time\":\"2026-12-29T09:45:20.577Z\",\"publish_time\":\"2026-12-29T09:46:31.577Z\",\"latitude\":12.97364,\"longitude\":77.49138,\"speed_kmph\":-25.5,\"heading\":23,\"device_id\":\"DEV-0204\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0001275",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0001275\",\"trip_id\":\"TRP-000574\",\"vehicle_id\":\"VEH-0520\",\"event_time\":\"2026-12-29T11:38:21.983Z\",\"publish_time\":\"2026-12-29T11:40:11.983Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":14.92,\"heading\":308,\"device_id\":\"DEV-0520\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0001287",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0001287\",\"trip_id\":\"TRP-000579\",\"vehicle_id\":\"VEH-0441\",\"event_time\":\"2026-12-28T10:16:35.510Z\",\"publish_time\":\"2026-12-28T10:17:31.510Z\",\"latitude\":12.96231,\"longitude\":77.591,\"speed_kmph\":42.29,\"heading\":297,\"device_id\":\"DEV-0441\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0001566",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0001566\",\"trip_id\":\"TRP-000706\",\"vehicle_id\":\"VEH-0179\",\"event_time\":\"2026-12-30T19:40:39.676Z\",\"publish_time\":\"2026-12-30T19:41:42.676Z\",\"latitude\":12.97655,\"longitude\":77.49449,\"speed_kmph\":-25.5,\"heading\":318,\"device_id\":\"DEV-0179\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0001579",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0001579\",\"trip_id\":\"TRP-000712\",\"vehicle_id\":\"VEH-0318\",\"event_time\":\"2026-12-28T22:14:38.159Z\",\"publish_time\":\"2026-12-28T22:15:23.159Z\",\"latitude\":13.05713,\"longitude\":77.58564,\"speed_kmph\":-25.5,\"heading\":7,\"device_id\":\"DEV-0318\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0001607",
+      "reason_code": "MISSING_REQUIRED_FIELD:device_id",
+      "payload": "{\"event_id\":\"GPS-0001607\",\"trip_id\":\"TRP-000726\",\"vehicle_id\":\"VEH-0223\",\"event_time\":\"2026-12-29T18:02:20.783Z\",\"publish_time\":\"2026-12-29T18:03:18.783Z\",\"latitude\":12.93517,\"longitude\":77.70267,\"speed_kmph\":45.48,\"heading\":12,\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0001618",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0001618\",\"trip_id\":\"TRP-000730\",\"vehicle_id\":\"VEH-0184\",\"event_time\":\"2026-12-30T00:11:39.535Z\",\"publish_time\":\"2026-12-30T00:12:17.535Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":41.09,\"heading\":93,\"device_id\":\"DEV-0184\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0001780",
+      "reason_code": "MISSING_REQUIRED_FIELD:device_id",
+      "payload": "{\"event_id\":\"GPS-0001780\",\"trip_id\":\"TRP-000808\",\"vehicle_id\":\"VEH-0556\",\"event_time\":\"2026-12-28T17:20:13.916Z\",\"publish_time\":\"2026-12-28T17:21:53.916Z\",\"latitude\":12.97105,\"longitude\":77.73345,\"speed_kmph\":56.41,\"heading\":11,\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0001799",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0001799\",\"trip_id\":\"TRP-000817\",\"vehicle_id\":\"VEH-0132\",\"event_time\":\"2026-12-29T20:34:22.908Z\",\"publish_time\":\"2026-12-29T20:35:21.908Z\",\"latitude\":12.97985,\"longitude\":77.74171,\"speed_kmph\":30.52,\"heading\":20,\"device_id\":\"DEV-0132\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0001829",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0001829\",\"trip_id\":\"TRP-000830\",\"vehicle_id\":\"VEH-0334\",\"event_time\":\"2026-12-29T10:11:57.988Z\",\"publish_time\":\"2026-12-29T10:13:07.988Z\",\"latitude\":12.87739,\"longitude\":77.67482,\"speed_kmph\":-25.5,\"heading\":272,\"device_id\":\"DEV-0334\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002009",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0002009\",\"trip_id\":\"TRP-000911\",\"vehicle_id\":\"VEH-0351\",\"event_time\":\"2026-12-28T02:28:17.983Z\",\"publish_time\":\"2026-12-28T02:28:20.983Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":26.91,\"heading\":133,\"device_id\":\"DEV-0351\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002064",
+      "reason_code": "MISSING_REQUIRED_FIELD:device_id",
+      "payload": "{\"event_id\":\"GPS-0002064\",\"trip_id\":\"TRP-000937\",\"vehicle_id\":\"VEH-0141\",\"event_time\":\"2026-12-29T23:13:15.279Z\",\"publish_time\":\"2026-12-29T23:13:53.279Z\",\"latitude\":12.96332,\"longitude\":77.58946,\"speed_kmph\":76.37,\"heading\":51,\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002080",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0002080\",\"trip_id\":\"TRP-000943\",\"vehicle_id\":\"VEH-0319\",\"event_time\":\"2026-12-29T20:39:05.728Z\",\"publish_time\":\"2026-12-29T20:40:08.728Z\",\"latitude\":12.88722,\"longitude\":77.6044,\"speed_kmph\":-25.5,\"heading\":85,\"device_id\":\"DEV-0319\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002108",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0002108\",\"trip_id\":\"TRP-000956\",\"vehicle_id\":\"VEH-0451\",\"event_time\":\"2026-12-28T08:48:32.716Z\",\"publish_time\":\"2026-12-28T08:48:57.716Z\",\"latitude\":12.83398,\"longitude\":77.65635,\"speed_kmph\":33.99,\"heading\":54,\"device_id\":\"DEV-0451\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002200",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0002200\",\"trip_id\":\"TRP-001001\",\"vehicle_id\":\"VEH-0204\",\"event_time\":\"2026-12-28T03:37:40.029Z\",\"publish_time\":\"2026-12-28T03:39:12.029Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":43.46,\"heading\":335,\"device_id\":\"DEV-0204\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002255",
+      "reason_code": "MISSING_REQUIRED_FIELD:device_id",
+      "payload": "{\"event_id\":\"GPS-0002255\",\"trip_id\":\"TRP-001026\",\"vehicle_id\":\"VEH-0073\",\"event_time\":\"2026-12-29T00:37:01.822Z\",\"publish_time\":\"2026-12-29T00:37:42.822Z\",\"latitude\":12.97583,\"longitude\":77.59597,\"speed_kmph\":47.71,\"heading\":356,\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002265",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0002265\",\"trip_id\":\"TRP-001031\",\"vehicle_id\":\"VEH-0197\",\"event_time\":\"2026-12-30T04:24:15.056Z\",\"publish_time\":\"2026-12-30T04:51:53.056Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":30.19,\"heading\":125,\"device_id\":\"DEV-0197\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002424",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0002424\",\"trip_id\":\"TRP-001100\",\"vehicle_id\":\"VEH-0352\",\"event_time\":\"2026-12-29T16:27:29.524Z\",\"publish_time\":\"2026-12-29T16:28:00.524Z\",\"latitude\":12.88856,\"longitude\":77.58516,\"speed_kmph\":-25.5,\"heading\":0,\"device_id\":\"DEV-0352\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002446",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0002446\",\"trip_id\":\"TRP-001109\",\"vehicle_id\":\"VEH-0212\",\"event_time\":\"2026-12-28T03:33:00.589Z\",\"publish_time\":\"2026-12-28T03:33:32.589Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":17.09,\"heading\":118,\"device_id\":\"DEV-0212\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002460",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0002460\",\"trip_id\":\"TRP-001115\",\"vehicle_id\":\"VEH-0455\",\"event_time\":\"2026-12-28T09:24:17.053Z\",\"publish_time\":\"2026-12-28T09:25:58.053Z\",\"latitude\":12.94393,\"longitude\":77.70219,\"speed_kmph\":72.05,\"heading\":160,\"device_id\":\"DEV-0455\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002484",
+      "reason_code": "MISSING_REQUIRED_FIELD:device_id",
+      "payload": "{\"event_id\":\"GPS-0002484\",\"trip_id\":\"TRP-001126\",\"vehicle_id\":\"VEH-0311\",\"event_time\":\"2026-12-30T15:48:56.388Z\",\"publish_time\":\"2026-12-30T15:49:05.388Z\",\"latitude\":13.00267,\"longitude\":77.63367,\"speed_kmph\":71.02,\"heading\":253,\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002508",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0002508\",\"trip_id\":\"TRP-001137\",\"vehicle_id\":\"VEH-0273\",\"event_time\":\"2026-12-28T18:25:20.995Z\",\"publish_time\":\"2026-12-28T18:25:32.995Z\",\"latitude\":12.97046,\"longitude\":77.49075,\"speed_kmph\":-25.5,\"heading\":53,\"device_id\":\"DEV-0273\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002598",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0002598\",\"trip_id\":\"TRP-001177\",\"vehicle_id\":\"VEH-0404\",\"event_time\":\"2026-12-29T02:17:12.808Z\",\"publish_time\":\"2026-12-29T02:17:25.808Z\",\"latitude\":12.97052,\"longitude\":77.58943,\"speed_kmph\":-25.5,\"heading\":113,\"device_id\":\"DEV-0404\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002727",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0002727\",\"trip_id\":\"TRP-001236\",\"vehicle_id\":\"VEH-0318\",\"event_time\":\"2026-12-28T19:06:40.452Z\",\"publish_time\":\"2026-12-28T19:07:19.452Z\",\"latitude\":12.87671,\"longitude\":77.59127,\"speed_kmph\":35.97,\"heading\":257,\"device_id\":\"DEV-0318\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002732",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0002732\",\"trip_id\":\"TRP-001238\",\"vehicle_id\":\"VEH-0498\",\"event_time\":\"2026-12-28T07:48:51.324Z\",\"publish_time\":\"2026-12-28T07:49:41.324Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":32.03,\"heading\":336,\"device_id\":\"DEV-0498\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002750",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0002750\",\"trip_id\":\"TRP-001247\",\"vehicle_id\":\"VEH-0417\",\"event_time\":\"2026-12-30T12:35:52.041Z\",\"publish_time\":\"2026-12-30T12:37:35.041Z\",\"latitude\":12.94335,\"longitude\":77.69346,\"speed_kmph\":49.54,\"heading\":25,\"device_id\":\"DEV-0417\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002761",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0002761\",\"trip_id\":\"TRP-001252\",\"vehicle_id\":\"VEH-0490\",\"event_time\":\"2026-12-30T03:40:27.686Z\",\"publish_time\":\"2026-12-30T03:41:58.686Z\",\"latitude\":12.92595,\"longitude\":77.55407,\"speed_kmph\":25.74,\"heading\":79,\"device_id\":\"DEV-0490\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002771",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0002771\",\"trip_id\":\"TRP-001256\",\"vehicle_id\":\"VEH-0494\",\"event_time\":\"2026-12-28T06:03:33.720Z\",\"publish_time\":\"2026-12-28T06:05:03.720Z\",\"latitude\":12.9716,\"longitude\":77.60014,\"speed_kmph\":-25.5,\"heading\":214,\"device_id\":\"DEV-0494\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002858",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0002858\",\"trip_id\":\"TRP-001298\",\"vehicle_id\":\"VEH-0502\",\"event_time\":\"2026-12-28T12:43:28.465Z\",\"publish_time\":\"2026-12-28T12:43:31.465Z\",\"latitude\":13.05834,\"longitude\":77.58416,\"speed_kmph\":-25.5,\"heading\":255,\"device_id\":\"DEV-0502\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002890",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0002890\",\"trip_id\":\"TRP-001313\",\"vehicle_id\":\"VEH-0522\",\"event_time\":\"2026-12-30T13:50:59.358Z\",\"publish_time\":\"2026-12-30T13:52:25.358Z\",\"latitude\":12.92327,\"longitude\":77.59294,\"speed_kmph\":-25.5,\"heading\":257,\"device_id\":\"DEV-0522\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002916",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0002916\",\"trip_id\":\"TRP-001324\",\"vehicle_id\":\"VEH-0342\",\"event_time\":\"2026-12-28T21:43:07.641Z\",\"publish_time\":\"2026-12-28T21:45:04.641Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":66.9,\"heading\":100,\"device_id\":\"DEV-0342\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002940",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0002940\",\"trip_id\":\"TRP-001334\",\"vehicle_id\":\"VEH-0528\",\"event_time\":\"2026-12-28T05:13:57.306Z\",\"publish_time\":\"2026-12-28T05:14:40.306Z\",\"latitude\":13.01776,\"longitude\":77.59355,\"speed_kmph\":-25.5,\"heading\":111,\"device_id\":\"DEV-0528\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0002955",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0002955\",\"trip_id\":\"TRP-001341\",\"vehicle_id\":\"VEH-0488\",\"event_time\":\"2026-12-28T11:21:25.162Z\",\"publish_time\":\"2026-12-28T11:23:02.162Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":26.6,\"heading\":29,\"device_id\":\"DEV-0488\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0003039",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0003039\",\"trip_id\":\"TRP-001380\",\"vehicle_id\":\"VEH-0069\",\"event_time\":\"2026-12-29T00:33:24.708Z\",\"publish_time\":\"2026-12-29T00:33:29.708Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":17.3,\"heading\":18,\"device_id\":\"DEV-0069\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0003061",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0003061\",\"trip_id\":\"TRP-001391\",\"vehicle_id\":\"VEH-0182\",\"event_time\":\"2026-12-28T06:20:40.147Z\",\"publish_time\":\"2026-12-28T06:20:42.147Z\",\"latitude\":12.96516,\"longitude\":77.59388,\"speed_kmph\":50.57,\"heading\":238,\"device_id\":\"DEV-0182\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0003086",
+      "reason_code": "MISSING_REQUIRED_FIELD:device_id",
+      "payload": "{\"event_id\":\"GPS-0003086\",\"trip_id\":\"TRP-001401\",\"vehicle_id\":\"VEH-0060\",\"event_time\":\"2026-12-29T11:46:43.425Z\",\"publish_time\":\"2026-12-29T11:48:36.425Z\",\"latitude\":12.92913,\"longitude\":77.6953,\"speed_kmph\":52.23,\"heading\":127,\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0003320",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0003320\",\"trip_id\":\"TRP-001507\",\"vehicle_id\":\"VEH-0270\",\"event_time\":\"2026-12-29T13:37:29.276Z\",\"publish_time\":\"2026-12-29T13:38:46.276Z\",\"latitude\":12.97947,\"longitude\":77.58642,\"speed_kmph\":-25.5,\"heading\":255,\"device_id\":\"DEV-0270\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0003331",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0003331\",\"trip_id\":\"TRP-001512\",\"vehicle_id\":\"VEH-0403\",\"event_time\":\"2026-12-30T10:53:55.267Z\",\"publish_time\":\"2026-12-30T10:55:42.267Z\",\"latitude\":12.87892,\"longitude\":77.59508,\"speed_kmph\":-25.5,\"heading\":272,\"device_id\":\"DEV-0403\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0003386",
+      "reason_code": "MISSING_REQUIRED_FIELD:device_id",
+      "payload": "{\"event_id\":\"GPS-0003386\",\"trip_id\":\"TRP-001538\",\"vehicle_id\":\"VEH-0427\",\"event_time\":\"2026-12-30T21:07:41.466Z\",\"publish_time\":\"2026-12-30T21:08:36.466Z\",\"latitude\":12.87858,\"longitude\":77.60341,\"speed_kmph\":35.87,\"heading\":23,\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0003410",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0003410\",\"trip_id\":\"TRP-001547\",\"vehicle_id\":\"VEH-0303\",\"event_time\":\"2026-12-28T18:28:10.265Z\",\"publish_time\":\"2026-12-28T18:29:59.265Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":71.39,\"heading\":338,\"device_id\":\"DEV-0303\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0003595",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0003595\",\"trip_id\":\"TRP-001626\",\"vehicle_id\":\"VEH-0037\",\"event_time\":\"2026-12-30T03:20:59.242Z\",\"publish_time\":\"2026-12-30T03:21:03.242Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":46.81,\"heading\":266,\"device_id\":\"DEV-0037\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0003598",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0003598\",\"trip_id\":\"TRP-001627\",\"vehicle_id\":\"VEH-0157\",\"event_time\":\"2026-12-28T08:28:31.603Z\",\"publish_time\":\"2026-12-28T08:30:15.603Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":46.25,\"heading\":233,\"device_id\":\"DEV-0157\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0003857",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0003857\",\"trip_id\":\"TRP-001745\",\"vehicle_id\":\"VEH-0419\",\"event_time\":\"2026-12-28T06:52:49.621Z\",\"publish_time\":\"2026-12-28T06:53:42.621Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":76.67,\"heading\":105,\"device_id\":\"DEV-0419\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0003902",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0003902\",\"trip_id\":\"TRP-001765\",\"vehicle_id\":\"VEH-0390\",\"event_time\":\"2026-12-28T01:11:43.708Z\",\"publish_time\":\"2026-12-28T01:12:51.708Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":16.67,\"heading\":22,\"device_id\":\"DEV-0390\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004067",
+      "reason_code": "MISSING_REQUIRED_FIELD:device_id",
+      "payload": "{\"event_id\":\"GPS-0004067\",\"trip_id\":\"TRP-001839\",\"vehicle_id\":\"VEH-0014\",\"event_time\":\"2026-12-29T06:12:13.575Z\",\"publish_time\":\"2026-12-29T07:01:52.575Z\",\"latitude\":12.96707,\"longitude\":77.74492,\"speed_kmph\":62.83,\"heading\":167,\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004260",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0004260\",\"trip_id\":\"TRP-001933\",\"vehicle_id\":\"VEH-0089\",\"event_time\":\"2026-12-30T00:13:26.637Z\",\"publish_time\":\"2026-12-30T01:04:01.637Z\",\"latitude\":13.05783,\"longitude\":77.57042,\"speed_kmph\":-25.5,\"heading\":49,\"device_id\":\"DEV-0089\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004324",
+      "reason_code": "MISSING_REQUIRED_FIELD:device_id",
+      "payload": "{\"event_id\":\"GPS-0004324\",\"trip_id\":\"TRP-001962\",\"vehicle_id\":\"VEH-0507\",\"event_time\":\"2026-12-30T04:28:49.034Z\",\"publish_time\":\"2026-12-30T04:30:21.034Z\",\"latitude\":13.05389,\"longitude\":77.584,\"speed_kmph\":38.18,\"heading\":228,\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004359",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0004359\",\"trip_id\":\"TRP-001977\",\"vehicle_id\":\"VEH-0527\",\"event_time\":\"2026-12-30T18:41:41.216Z\",\"publish_time\":\"2026-12-30T18:43:38.216Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":35.54,\"heading\":145,\"device_id\":\"DEV-0527\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004365",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0004365\",\"trip_id\":\"TRP-001980\",\"vehicle_id\":\"VEH-0421\",\"event_time\":\"2026-12-28T23:59:01.037Z\",\"publish_time\":\"2026-12-29T00:00:38.037Z\",\"latitude\":12.96213,\"longitude\":77.59313,\"speed_kmph\":-25.5,\"heading\":135,\"device_id\":\"DEV-0421\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004375",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0004375\",\"trip_id\":\"TRP-001984\",\"vehicle_id\":\"VEH-0027\",\"event_time\":\"2026-12-28T01:52:07.685Z\",\"publish_time\":\"2026-12-28T01:52:42.685Z\",\"latitude\":12.97012,\"longitude\":77.60122,\"speed_kmph\":-25.5,\"heading\":182,\"device_id\":\"DEV-0027\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004463",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0004463\",\"trip_id\":\"TRP-002023\",\"vehicle_id\":\"VEH-0109\",\"event_time\":\"2026-12-29T05:05:41.685Z\",\"publish_time\":\"2026-12-29T05:07:37.685Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":52.36,\"heading\":220,\"device_id\":\"DEV-0109\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004486",
+      "reason_code": "MISSING_REQUIRED_FIELD:device_id",
+      "payload": "{\"event_id\":\"GPS-0004486\",\"trip_id\":\"TRP-002035\",\"vehicle_id\":\"VEH-0170\",\"event_time\":\"2026-12-28T14:35:44.876Z\",\"publish_time\":\"2026-12-28T14:36:52.876Z\",\"latitude\":12.87204,\"longitude\":77.59119,\"speed_kmph\":2.42,\"heading\":45,\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004499",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0004499\",\"trip_id\":\"TRP-002040\",\"vehicle_id\":\"VEH-0035\",\"event_time\":\"2026-12-30T03:44:44.597Z\",\"publish_time\":\"2026-12-30T03:45:38.597Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":37.23,\"heading\":178,\"device_id\":\"DEV-0035\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004523",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0004523\",\"trip_id\":\"TRP-002054\",\"vehicle_id\":\"VEH-0231\",\"event_time\":\"2026-12-29T14:05:07.755Z\",\"publish_time\":\"2026-12-29T14:05:54.755Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":56.56,\"heading\":289,\"device_id\":\"DEV-0231\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004569",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0004569\",\"trip_id\":\"TRP-002073\",\"vehicle_id\":\"VEH-0512\",\"event_time\":\"2026-12-30T08:47:30.654Z\",\"publish_time\":\"2026-12-30T08:48:27.654Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":23.92,\"heading\":331,\"device_id\":\"DEV-0512\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004826",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0004826\",\"trip_id\":\"TRP-002195\",\"vehicle_id\":\"VEH-0228\",\"event_time\":\"2026-12-30T03:22:37.490Z\",\"publish_time\":\"2026-12-30T03:24:28.490Z\",\"latitude\":12.92824,\"longitude\":77.68594,\"speed_kmph\":54.26,\"heading\":272,\"device_id\":\"DEV-0228\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004847",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0004847\",\"trip_id\":\"TRP-002205\",\"vehicle_id\":\"VEH-0179\",\"event_time\":\"2026-12-29T11:29:16.279Z\",\"publish_time\":\"2026-12-29T11:30:23.279Z\",\"latitude\":12.97459,\"longitude\":77.74122,\"speed_kmph\":38.54,\"heading\":193,\"device_id\":\"DEV-0179\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004874",
+      "reason_code": "MISSING_REQUIRED_FIELD:device_id",
+      "payload": "{\"event_id\":\"GPS-0004874\",\"trip_id\":\"TRP-002217\",\"vehicle_id\":\"VEH-0112\",\"event_time\":\"2026-12-28T07:21:45.475Z\",\"publish_time\":\"2026-12-28T07:22:26.475Z\",\"latitude\":12.97833,\"longitude\":77.59448,\"speed_kmph\":18.82,\"heading\":121,\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004886",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0004886\",\"trip_id\":\"TRP-002222\",\"vehicle_id\":\"VEH-0380\",\"event_time\":\"2026-12-29T14:06:09.277Z\",\"publish_time\":\"2026-12-29T14:06:46.277Z\",\"latitude\":13.19491,\"longitude\":77.70353,\"speed_kmph\":50.65,\"heading\":152,\"device_id\":\"DEV-0380\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004903",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0004903\",\"trip_id\":\"TRP-002230\",\"vehicle_id\":\"VEH-0114\",\"event_time\":\"2026-12-30T05:50:58.521Z\",\"publish_time\":\"2026-12-30T05:51:06.521Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":72.75,\"heading\":286,\"device_id\":\"DEV-0114\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004922",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0004922\",\"trip_id\":\"TRP-002240\",\"vehicle_id\":\"VEH-0396\",\"event_time\":\"2026-12-29T16:26:37.678Z\",\"publish_time\":\"2026-12-29T16:26:54.678Z\",\"latitude\":12.93249,\"longitude\":77.6875,\"speed_kmph\":6,\"heading\":259,\"device_id\":\"DEV-0396\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0004991",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0004991\",\"trip_id\":\"TRP-002271\",\"vehicle_id\":\"VEH-0584\",\"event_time\":\"2026-12-29T18:04:23.876Z\",\"publish_time\":\"2026-12-29T18:06:02.876Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":18.16,\"heading\":101,\"device_id\":\"DEV-0584\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005026",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0005026\",\"trip_id\":\"TRP-002287\",\"vehicle_id\":\"VEH-0102\",\"event_time\":\"2026-12-29T14:25:04.801Z\",\"publish_time\":\"2026-12-29T14:25:59.801Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":18.94,\"heading\":267,\"device_id\":\"DEV-0102\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005033",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0005033\",\"trip_id\":\"TRP-002289\",\"vehicle_id\":\"VEH-0258\",\"event_time\":\"2026-12-30T15:26:12.904Z\",\"publish_time\":\"2026-12-30T15:26:46.904Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":43.04,\"heading\":31,\"device_id\":\"DEV-0258\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005084",
+      "reason_code": "MISSING_REQUIRED_FIELD:device_id",
+      "payload": "{\"event_id\":\"GPS-0005084\",\"trip_id\":\"TRP-002312\",\"vehicle_id\":\"VEH-0009\",\"event_time\":\"2026-12-29T09:19:02.934Z\",\"publish_time\":\"2026-12-29T09:19:08.934Z\",\"latitude\":13.05904,\"longitude\":77.57374,\"speed_kmph\":45.79,\"heading\":181,\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005152",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0005152\",\"trip_id\":\"TRP-002341\",\"vehicle_id\":\"VEH-0086\",\"event_time\":\"2026-12-28T21:56:52.697Z\",\"publish_time\":\"2026-12-28T21:58:15.697Z\",\"latitude\":12.97197,\"longitude\":77.73512,\"speed_kmph\":-25.5,\"heading\":331,\"device_id\":\"DEV-0086\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005321",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0005321\",\"trip_id\":\"TRP-002419\",\"vehicle_id\":\"VEH-0255\",\"event_time\":\"2026-12-30T17:17:08.752Z\",\"publish_time\":\"2026-12-30T17:18:24.752Z\",\"latitude\":12.97087,\"longitude\":77.74025,\"speed_kmph\":-25.5,\"heading\":89,\"device_id\":\"DEV-0255\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005350",
+      "reason_code": "MISSING_REQUIRED_FIELD:device_id",
+      "payload": "{\"event_id\":\"GPS-0005350\",\"trip_id\":\"TRP-002433\",\"vehicle_id\":\"VEH-0337\",\"event_time\":\"2026-12-29T17:32:06.851Z\",\"publish_time\":\"2026-12-29T17:32:26.851Z\",\"latitude\":12.94642,\"longitude\":77.72502,\"speed_kmph\":60.23,\"heading\":320,\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005368",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0005368\",\"trip_id\":\"TRP-002440\",\"vehicle_id\":\"VEH-0042\",\"event_time\":\"2026-12-29T10:13:17.807Z\",\"publish_time\":\"2026-12-29T10:13:36.807Z\",\"latitude\":13.20361,\"longitude\":77.71409,\"speed_kmph\":49.04,\"heading\":282,\"device_id\":\"DEV-0042\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005403",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0005403\",\"trip_id\":\"TRP-002456\",\"vehicle_id\":\"VEH-0062\",\"event_time\":\"2026-12-28T07:20:09.660Z\",\"publish_time\":\"2026-12-28T07:21:28.660Z\",\"latitude\":12.90452,\"longitude\":77.6196,\"speed_kmph\":43.61,\"heading\":320,\"device_id\":\"DEV-0062\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005427",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0005427\",\"trip_id\":\"TRP-002465\",\"vehicle_id\":\"VEH-0577\",\"event_time\":\"2026-12-28T21:12:39.954Z\",\"publish_time\":\"2026-12-28T21:14:32.954Z\",\"latitude\":13.06986,\"longitude\":77.5855,\"speed_kmph\":-25.5,\"heading\":275,\"device_id\":\"DEV-0577\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005457",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0005457\",\"trip_id\":\"TRP-002478\",\"vehicle_id\":\"VEH-0379\",\"event_time\":\"2026-12-28T18:10:40.925Z\",\"publish_time\":\"2026-12-28T18:12:11.925Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":66.49,\"heading\":297,\"device_id\":\"DEV-0379\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005508",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0005508\",\"trip_id\":\"TRP-002501\",\"vehicle_id\":\"VEH-0439\",\"event_time\":\"2026-12-29T00:08:42.965Z\",\"publish_time\":\"2026-12-29T00:09:50.965Z\",\"latitude\":13.02008,\"longitude\":77.65784,\"speed_kmph\":-25.5,\"heading\":282,\"device_id\":\"DEV-0439\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005516",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0005516\",\"trip_id\":\"TRP-002504\",\"vehicle_id\":\"VEH-0106\",\"event_time\":\"2026-12-30T02:56:25.992Z\",\"publish_time\":\"2026-12-30T02:58:15.992Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":49.33,\"heading\":116,\"device_id\":\"DEV-0106\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005577",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0005577\",\"trip_id\":\"TRP-002535\",\"vehicle_id\":\"VEH-0383\",\"event_time\":\"2026-12-30T15:53:07.345Z\",\"publish_time\":\"2026-12-30T15:54:49.345Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":36.18,\"heading\":130,\"device_id\":\"DEV-0383\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005705",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0005705\",\"trip_id\":\"TRP-002591\",\"vehicle_id\":\"VEH-0189\",\"event_time\":\"2026-12-29T03:18:28.906Z\",\"publish_time\":\"2026-12-29T03:19:55.906Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":21.9,\"heading\":203,\"device_id\":\"DEV-0189\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005792",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0005792\",\"trip_id\":\"TRP-002631\",\"vehicle_id\":\"VEH-0441\",\"event_time\":\"2026-12-28T01:34:16.568Z\",\"publish_time\":\"2026-12-28T01:35:35.568Z\",\"latitude\":12.97534,\"longitude\":77.55355,\"speed_kmph\":56.4,\"heading\":156,\"device_id\":\"DEV-0441\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005861",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0005861\",\"trip_id\":\"TRP-002664\",\"vehicle_id\":\"VEH-0358\",\"event_time\":\"2026-12-29T03:53:18.517Z\",\"publish_time\":\"2026-12-29T03:54:25.517Z\",\"latitude\":12.82952,\"longitude\":77.65906,\"speed_kmph\":-25.5,\"heading\":143,\"device_id\":\"DEV-0358\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005863",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0005863\",\"trip_id\":\"TRP-002664\",\"vehicle_id\":\"VEH-0358\",\"event_time\":\"2026-12-29T04:04:08.517Z\",\"publish_time\":\"2026-12-29T04:04:28.517Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":75.2,\"heading\":69,\"device_id\":\"DEV-0358\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005871",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0005871\",\"trip_id\":\"TRP-002668\",\"vehicle_id\":\"VEH-0515\",\"event_time\":\"2026-12-29T14:40:04.219Z\",\"publish_time\":\"2026-12-29T14:40:49.219Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":14.91,\"heading\":204,\"device_id\":\"DEV-0515\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005904",
+      "reason_code": "UNSUPPORTED_SCHEMA_VERSION",
+      "payload": "{\"event_id\":\"GPS-0005904\",\"trip_id\":\"TRP-002686\",\"vehicle_id\":\"VEH-0581\",\"event_time\":\"2026-12-29T15:30:15.099Z\",\"publish_time\":\"2026-12-29T15:31:31.099Z\",\"latitude\":12.87677,\"longitude\":77.59491,\"speed_kmph\":33.35,\"heading\":178,\"device_id\":\"DEV-0581\",\"schema_version\":\"9.9\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0005940",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0005940\",\"trip_id\":\"TRP-002703\",\"vehicle_id\":\"VEH-0369\",\"event_time\":\"2026-12-28T15:45:04.534Z\",\"publish_time\":\"2026-12-28T15:46:26.534Z\",\"latitude\":13.05949,\"longitude\":77.57105,\"speed_kmph\":-25.5,\"heading\":357,\"device_id\":\"DEV-0369\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0006012",
+      "reason_code": "INVALID_SPEED_VALUE",
+      "payload": "{\"event_id\":\"GPS-0006012\",\"trip_id\":\"TRP-002736\",\"vehicle_id\":\"VEH-0443\",\"event_time\":\"2026-12-30T06:25:14.699Z\",\"publish_time\":\"2026-12-30T06:27:13.699Z\",\"latitude\":12.97159,\"longitude\":77.59347,\"speed_kmph\":-25.5,\"heading\":323,\"device_id\":\"DEV-0443\",\"schema_version\":\"1.0\"}"
+    },
+    {
+      "source": "gps_events",
+      "event_id": "GPS-0006018",
+      "reason_code": "INVALID_COORDINATE_RANGE",
+      "payload": "{\"event_id\":\"GPS-0006018\",\"trip_id\":\"TRP-002739\",\"vehicle_id\":\"VEH-0263\",\"event_time\":\"2026-12-29T04:45:55.187Z\",\"publish_time\":\"2026-12-29T04:46:39.187Z\",\"latitude\":95.12345,\"longitude\":200.54321,\"speed_kmph\":35.5,\"heading\":75,\"device_id\":\"DEV-0263\",\"schema_version\":\"1.0\"}"
+    }
+  ]
+}

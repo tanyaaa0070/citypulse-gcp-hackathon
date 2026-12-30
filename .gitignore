@@ -1,0 +1,9 @@
+# Local SQLite database & heavy generated raw CSV/JSON payloads
+warehouse/*.sqlite
+warehouse/*.sqlite-wal
+warehouse/*.sqlite-shm
+data_lake/raw/
+node_modules/
+*.zip
+.DS_Store
+Thumbs.db

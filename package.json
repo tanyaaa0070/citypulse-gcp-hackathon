@@ -1,0 +1,17 @@
+{
+  "name": "citypulse-mobility-platform",
+  "version": "1.0.0",
+  "description": "CityPulse Real-Time Mobility Intelligence & BigQuery Analytics Platform (Day 09 GCP Data Engineering Hackathon)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "generate": "node src/generate_data.mjs",
+    "pipeline": "node src/run_pipeline.mjs",
+    "drills": "node src/run_failure_drills.mjs",
+    "analytics": "node src/run_analytics.mjs",
+    "all": "node src/generate_data.mjs && node src/run_pipeline.mjs && node src/run_analytics.mjs && node src/run_failure_drills.mjs && node src/build_report.mjs"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

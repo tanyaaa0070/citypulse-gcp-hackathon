@@ -1,0 +1,100 @@
+{
+  "batch_id": "BATCH-20261230-001",
+  "ingestion_date": "2026-12-30",
+  "generated_at": "2026-12-30T06:28:14.058Z",
+  "synthetic_data_only": true,
+  "no_real_pii": true,
+  "gcs_lifecycle_policy": {
+    "raw_standard_to_nearline_days": 30,
+    "raw_nearline_to_coldline_days": 90,
+    "raw_delete_days": 365,
+    "quarantine_delete_days": 180,
+    "object_versioning": true
+  },
+  "objects": [
+    {
+      "object_uri": "gs://citypulse-raw-landing/vehicles/ingestion_date=2026-12-30/batch_id=BATCH-20261230-001/vehicles.csv",
+      "local_path": "data_lake/raw/vehicles/ingestion_date=2026-12-30/batch_id=BATCH-20261230-001/vehicles.csv",
+      "source": "vehicles",
+      "ingestion_date": "2026-12-30",
+      "batch_id": "BATCH-20261230-001",
+      "bytes": 21565,
+      "record_count": 600,
+      "sha256_checksum": "942b5c87518e3006de340747361eb471d2ff1aef43abb56622c1adee906ba9bd",
+      "ingested_at": "2026-12-30T06:00:00.000Z",
+      "processing_state": "LANDED"
+    },
+    {
+      "object_uri": "gs://citypulse-raw-landing/drivers/ingestion_date=2026-12-30/batch_id=BATCH-20261230-001/drivers.csv",
+      "local_path": "data_lake/raw/drivers/ingestion_date=2026-12-30/batch_id=BATCH-20261230-001/drivers.csv",
+      "source": "drivers",
+      "ingestion_date": "2026-12-30",
+      "batch_id": "BATCH-20261230-001",
+      "bytes": 27822,
+      "record_count": 750,
+      "sha256_checksum": "44136a3f25a023692c2e47e3c8edfab8b89049ae367e50756cc69158474e7d1f",
+      "ingested_at": "2026-12-30T06:00:00.000Z",
+      "processing_state": "LANDED"
+    },
+    {
+      "object_uri": "gs://citypulse-raw-landing/trips/ingestion_date=2026-12-30/batch_id=BATCH-20261230-001/trips.csv",
+      "local_path": "data_lake/raw/trips/ingestion_date=2026-12-30/batch_id=BATCH-20261230-001/trips.csv",
+      "source": "trips",
+      "ingestion_date": "2026-12-30",
+      "batch_id": "BATCH-20261230-001",
+      "bytes": 4145223,
+      "record_count": 25000,
+      "sha256_checksum": "9a1ff70f838c444b19f1134a454a2dc0bd7f71e9e629c12ec012837289f4120e",
+      "ingested_at": "2026-12-30T06:00:00.000Z",
+      "processing_state": "LANDED"
+    },
+    {
+      "object_uri": "gs://citypulse-raw-landing/payments/ingestion_date=2026-12-30/batch_id=BATCH-20261230-001/payments.csv",
+      "local_path": "data_lake/raw/payments/ingestion_date=2026-12-30/batch_id=BATCH-20261230-001/payments.csv",
+      "source": "payments",
+      "ingestion_date": "2026-12-30",
+      "batch_id": "BATCH-20261230-001",
+      "bytes": 1859133,
+      "record_count": 21849,
+      "sha256_checksum": "7a7c3fb087ca60a903fdcf1d543ed17328c186633bcf064e268690a52a78daf1",
+      "ingested_at": "2026-12-30T06:00:00.000Z",
+      "processing_state": "LANDED"
+    },
+    {
+      "object_uri": "gs://citypulse-raw-landing/service_incidents/ingestion_date=2026-12-30/batch_id=BATCH-20261230-001/service_incidents.csv",
+      "local_path": "data_lake/raw/service_incidents/ingestion_date=2026-12-30/batch_id=BATCH-20261230-001/service_incidents.csv",
+      "source": "service_incidents",
+      "ingestion_date": "2026-12-30",
+      "batch_id": "BATCH-20261230-001",
+      "bytes": 99030,
+      "record_count": 1229,
+      "sha256_checksum": "758e5cf7c084e7359b4d52485517f2715852dc2ff3e893da13f1db06906c2cba",
+      "ingested_at": "2026-12-30T06:00:00.000Z",
+      "processing_state": "LANDED"
+    },
+    {
+      "object_uri": "gs://citypulse-raw-landing/gps_events/ingestion_date=2026-12-30/batch_id=BATCH-20261230-001/gps_events.json",
+      "local_path": "data_lake/raw/gps_events/ingestion_date=2026-12-30/batch_id=BATCH-20261230-001/gps_events.json",
+      "source": "gps_events",
+      "ingestion_date": "2026-12-30",
+      "batch_id": "BATCH-20261230-001",
+      "bytes": 15377654,
+      "record_count": 55867,
+      "sha256_checksum": "976ebe3a152d30ae4c958e2ccc7084b18f4cf9a4be00ed69d0e5940bb5ad99e3",
+      "ingested_at": "2026-12-30T06:00:00.000Z",
+      "processing_state": "LANDED"
+    },
+    {
+      "object_uri": "gs://citypulse-raw-landing/stream_events/ingestion_date=2026-12-30/batch_id=BATCH-20261230-001/stream_events.json",
+      "local_path": "data_lake/raw/stream_events/ingestion_date=2026-12-30/batch_id=BATCH-20261230-001/stream_events.json",
+      "source": "stream_events",
+      "ingestion_date": "2026-12-30",
+      "batch_id": "BATCH-20261230-001",
+      "bytes": 5761163,
+      "record_count": 14114,
+      "sha256_checksum": "f6dc109beb965af5f759e35fece971691e9856abd5a11d5211329d6da212932d",
+      "ingested_at": "2026-12-30T06:00:00.000Z",
+      "processing_state": "LANDED"
+    }
+  ]
+}

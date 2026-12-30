@@ -1,0 +1,62 @@
+# CityPulse Cloud Workflows Orchestration (Mission C / Production GCP)
+# Coordinates batch landing -> Dataflow/BigQuery MERGE -> DQ Gate -> Trusted Mart Publish
+main:
+  params: [args]
+  steps:
+    - init:
+        assign:
+          - project_id: ${default(map.get(args, "project_id"), "citypulse-gcp")}
+          - batch_id: ${default(map.get(args, "batch_id"), "BATCH-DAILY")}
+    - run_trip_lifecycle_merge:
+        call: googleapis.bigquery.v2.jobs.query
+        args:
+          projectId: ${project_id}
+          body:
+            useLegacySql: false
+            query: "CALL `citypulse_refined.sp_merge_trip_lifecycle`(@batch_id)"
+            queryParameters:
+              - name: batch_id
+                parameterType: { type: "STRING" }
+                parameterValue: { value: ${batch_id} }
+        result: merge_result
+    - evaluate_reconciliation_gate:
+        call: googleapis.bigquery.v2.jobs.query
+        args:
+          projectId: ${project_id}
+          body:
+            useLegacySql: false
+            query: |
+              SELECT reconciliation_gate_status
+              FROM `citypulse_mart.dq_scorecard`
+              ORDER BY evaluated_at DESC LIMIT 1
+        result: gate_result
+    - check_gate:
+        switch:
+          - condition: ${gate_result.rows[0].f[0].v == "PASS"}
+            next: publish_trusted_revenue_mart
+        next: block_and_alert
+    - publish_trusted_revenue_mart:
+        call: googleapis.bigquery.v2.jobs.query
+        args:
+          projectId: ${project_id}
+          body:
+            useLegacySql: false
+            query: "CALL `citypulse_mart.sp_publish_trusted_revenue`(@batch_id)"
+            queryParameters:
+              - name: batch_id
+                parameterType: { type: "STRING" }
+                parameterValue: { value: ${batch_id} }
+        result: publish_result
+        next: done
+    - block_and_alert:
+        call: sys.log
+        args:
+          severity: ERROR
+          text: '${"CRITICAL: Reconciliation gate BLOCKED trusted revenue mart publish for " + batch_id}'
+        next: fail_run
+    - fail_run:
+        raise: '${"ReconciliationGateBlocked: " + batch_id}'
+    - done:
+        return:
+          status: "SUCCESS"
+          batch_id: ${batch_id}

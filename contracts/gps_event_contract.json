@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "citypulse://contracts/gps_event/v1",
+  "title": "CityPulse GPS Telemetry Event Contract",
+  "description": "JSON Schema data contract for simulated vehicle GPS ping events (Mission A).",
+  "contract_version": "1.0.0",
+  "supported_schema_versions": ["1.0", "1.1"],
+  "type": "object",
+  "required": [
+    "event_id",
+    "trip_id",
+    "vehicle_id",
+    "event_time",
+    "latitude",
+    "longitude",
+    "speed_kmph",
+    "heading",
+    "device_id"
+  ],
+  "properties": {
+    "event_id": { "type": "string", "pattern": "^GPS-[A-Z0-9-]+$", "minLength": 6 },
+    "trip_id": { "type": "string", "pattern": "^TRP-[A-Z0-9-]+$", "minLength": 6 },
+    "vehicle_id": { "type": "string", "pattern": "^VEH-[0-9]{4,6}$" },
+    "event_time": { "type": "string", "format": "date-time" },
+    "publish_time": { "type": "string", "format": "date-time" },
+    "latitude": { "type": "number", "minimum": 12.7, "maximum": 13.3, "note": "Synthetic metro bounding box (no real PII/locations)" },
+    "longitude": { "type": "number", "minimum": 77.3, "maximum": 77.9, "note": "Synthetic metro bounding box" },
+    "speed_kmph": { "type": "number", "minimum": 0, "maximum": 140 },
+    "heading": { "type": "number", "minimum": 0, "maximum": 360 },
+    "device_id": { "type": "string", "pattern": "^DEV-[0-9]{4,6}$" },
+    "schema_version": { "type": "string", "enum": ["1.0", "1.1"] }
+  },
+  "validation_rules": {
+    "reject_reasons": [
+      "MALFORMED_JSON",
+      "MISSING_REQUIRED_FIELD",
+      "UNSUPPORTED_SCHEMA_VERSION",
+      "INVALID_COORDINATE_RANGE",
+      "INVALID_SPEED_VALUE",
+      "INVALID_HEADING_VALUE",
+      "INVALID_TIMESTAMP",
+      "FUTURE_TIMESTAMP_EXCEEDS_SKEW"
+    ],
+    "max_clock_skew_seconds": 300,
+    "allowed_lateness_minutes": 10
+  }
+}

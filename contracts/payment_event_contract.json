@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "citypulse://contracts/payment_event/v1",
+  "title": "CityPulse Payment Event Contract",
+  "description": "JSON Schema data contract for payment capture and reconciliation events (Mission A & E).",
+  "contract_version": "1.0.0",
+  "supported_schema_versions": ["1.0", "1.1"],
+  "type": "object",
+  "required": [
+    "payment_id",
+    "trip_id",
+    "payment_time",
+    "amount",
+    "payment_status",
+    "payment_method",
+    "transaction_reference"
+  ],
+  "properties": {
+    "payment_id": { "type": "string", "pattern": "^PAY-[A-Z0-9-]+$" },
+    "trip_id": { "type": "string", "pattern": "^TRP-[A-Z0-9-]+$" },
+    "payment_time": { "type": "string", "format": "date-time" },
+    "amount": { "type": "number", "minimum": 0, "maximum": 50000 },
+    "payment_status": { "type": "string", "enum": ["CAPTURED", "PENDING", "FAILED", "REFUNDED", "PARTIAL"] },
+    "payment_method": { "type": "string", "enum": ["CARD", "UPI", "WALLET", "CASH", "CORPORATE"] },
+    "transaction_reference": { "type": "string", "minLength": 6 },
+    "schema_version": { "type": "string", "enum": ["1.0", "1.1"] }
+  },
+  "reconciliation_thresholds": {
+    "critical_orphan_payment_pct": 2.0,
+    "critical_duplicate_payment_pct": 2.0,
+    "critical_unreconciled_amount_pct": 5.0,
+    "warning_partial_payment_pct": 3.0
+  }
+}

@@ -1,0 +1,957 @@
+{
+  "generated_at": "2026-12-30T06:28:17.082Z",
+  "query_count": 10,
+  "queries": {
+    "Q1_demand_by_zone_5min": {
+      "title": "Trips and booking demand by service zone and 5-minute interval (top 12 windows)",
+      "row_count": 12,
+      "rows": [
+        {
+          "window_start": "2026-12-28T17:35:00.000Z",
+          "pickup_zone": "ZONE_CENTRAL",
+          "trip_bookings": 15,
+          "completed_trips": 11,
+          "cancelled_trips": 4,
+          "gps_ping_count": 66,
+          "avg_speed_kmph": 42.51
+        },
+        {
+          "window_start": "2026-12-30T17:10:00.000Z",
+          "pickup_zone": "ZONE_CENTRAL",
+          "trip_bookings": 14,
+          "completed_trips": 8,
+          "cancelled_trips": 4,
+          "gps_ping_count": 75,
+          "avg_speed_kmph": 39.55
+        },
+        {
+          "window_start": "2026-12-28T07:50:00.000Z",
+          "pickup_zone": "ZONE_CENTRAL",
+          "trip_bookings": 13,
+          "completed_trips": 12,
+          "cancelled_trips": 1,
+          "gps_ping_count": 65,
+          "avg_speed_kmph": 45.18
+        },
+        {
+          "window_start": "2026-12-28T08:55:00.000Z",
+          "pickup_zone": "ZONE_CENTRAL",
+          "trip_bookings": 13,
+          "completed_trips": 13,
+          "cancelled_trips": 0,
+          "gps_ping_count": 64,
+          "avg_speed_kmph": 42.4
+        },
+        {
+          "window_start": "2026-12-28T10:00:00.000Z",
+          "pickup_zone": "ZONE_CENTRAL",
+          "trip_bookings": 13,
+          "completed_trips": 10,
+          "cancelled_trips": 3,
+          "gps_ping_count": 58,
+          "avg_speed_kmph": 44.36
+        },
+        {
+          "window_start": "2026-12-28T14:15:00.000Z",
+          "pickup_zone": "ZONE_CENTRAL",
+          "trip_bookings": 13,
+          "completed_trips": 8,
+          "cancelled_trips": 5,
+          "gps_ping_count": 70,
+          "avg_speed_kmph": 38.63
+        },
+        {
+          "window_start": "2026-12-28T23:10:00.000Z",
+          "pickup_zone": "ZONE_CENTRAL",
+          "trip_bookings": 13,
+          "completed_trips": 11,
+          "cancelled_trips": 2,
+          "gps_ping_count": 62,
+          "avg_speed_kmph": 39.84
+        },
+        {
+          "window_start": "2026-12-30T15:35:00.000Z",
+          "pickup_zone": "ZONE_TECHPARK",
+          "trip_bookings": 13,
+          "completed_trips": 9,
+          "cancelled_trips": 2,
+          "gps_ping_count": 74,
+          "avg_speed_kmph": 43.64
+        },
+        {
+          "window_start": "2026-12-28T00:25:00.000Z",
+          "pickup_zone": "ZONE_CENTRAL",
+          "trip_bookings": 12,
+          "completed_trips": 9,
+          "cancelled_trips": 3,
+          "gps_ping_count": 42,
+          "avg_speed_kmph": 36.66
+        },
+        {
+          "window_start": "2026-12-28T04:50:00.000Z",
+          "pickup_zone": "ZONE_CENTRAL",
+          "trip_bookings": 12,
+          "completed_trips": 7,
+          "cancelled_trips": 4,
+          "gps_ping_count": 75,
+          "avg_speed_kmph": 39.62
+        },
+        {
+          "window_start": "2026-12-28T15:35:00.000Z",
+          "pickup_zone": "ZONE_TECHPARK",
+          "trip_bookings": 12,
+          "completed_trips": 9,
+          "cancelled_trips": 2,
+          "gps_ping_count": 61,
+          "avg_speed_kmph": 36.3
+        },
+        {
+          "window_start": "2026-12-28T21:25:00.000Z",
+          "pickup_zone": "ZONE_TECHPARK",
+          "trip_bookings": 12,
+          "completed_trips": 11,
+          "cancelled_trips": 1,
+          "gps_ping_count": 67,
+          "avg_speed_kmph": 43.16
+        }
+      ]
+    },
+    "Q2_avg_wait_and_duration_by_zone": {
+      "title": "Average pickup wait time and trip duration by service zone",
+      "row_count": 8,
+      "rows": [
+        {
+          "pickup_zone": "ZONE_CENTRAL",
+          "total_trips": 4916,
+          "avg_pickup_wait_min": 10.06,
+          "avg_trip_duration_min": 33.24,
+          "avg_completed_fare": 468.35
+        },
+        {
+          "pickup_zone": "ZONE_TECHPARK",
+          "total_trips": 4132,
+          "avg_pickup_wait_min": 10.06,
+          "avg_trip_duration_min": 33.05,
+          "avg_completed_fare": 467.5
+        },
+        {
+          "pickup_zone": "ZONE_AIRPORT",
+          "total_trips": 3019,
+          "avg_pickup_wait_min": 10.08,
+          "avg_trip_duration_min": 32.88,
+          "avg_completed_fare": 625.51
+        },
+        {
+          "pickup_zone": "ZONE_SOUTH",
+          "total_trips": 2949,
+          "avg_pickup_wait_min": 9.95,
+          "avg_trip_duration_min": 33.36,
+          "avg_completed_fare": 473.27
+        },
+        {
+          "pickup_zone": "ZONE_NORTH",
+          "total_trips": 2702,
+          "avg_pickup_wait_min": 9.95,
+          "avg_trip_duration_min": 33.05,
+          "avg_completed_fare": 466.96
+        },
+        {
+          "pickup_zone": "ZONE_EAST",
+          "total_trips": 2487,
+          "avg_pickup_wait_min": 9.96,
+          "avg_trip_duration_min": 33.26,
+          "avg_completed_fare": 467.8
+        },
+        {
+          "pickup_zone": "ZONE_WEST",
+          "total_trips": 2446,
+          "avg_pickup_wait_min": 9.79,
+          "avg_trip_duration_min": 32.42,
+          "avg_completed_fare": 458.66
+        },
+        {
+          "pickup_zone": "ZONE_HARBOR",
+          "total_trips": 2349,
+          "avg_pickup_wait_min": 10.22,
+          "avg_trip_duration_min": 32.98,
+          "avg_completed_fare": 465.22
+        }
+      ]
+    },
+    "Q3_vehicle_utilisation_by_type_zone": {
+      "title": "Vehicle utilisation by vehicle type and service zone (top 15)",
+      "row_count": 15,
+      "rows": [
+        {
+          "vehicle_type": "SHUTTLE_VAN",
+          "service_zone": "ZONE_AIRPORT",
+          "fleet_size": 13,
+          "total_trips": 490,
+          "trips_per_vehicle": 37.69,
+          "total_active_hours": 269.83
+        },
+        {
+          "vehicle_type": "AUTO_EV",
+          "service_zone": "ZONE_NORTH",
+          "fleet_size": 14,
+          "total_trips": 525,
+          "trips_per_vehicle": 37.5,
+          "total_active_hours": 285.06
+        },
+        {
+          "vehicle_type": "SUV",
+          "service_zone": "ZONE_WEST",
+          "fleet_size": 10,
+          "total_trips": 365,
+          "trips_per_vehicle": 36.5,
+          "total_active_hours": 198.62
+        },
+        {
+          "vehicle_type": "SHUTTLE_VAN",
+          "service_zone": "ZONE_EAST",
+          "fleet_size": 15,
+          "total_trips": 544,
+          "trips_per_vehicle": 36.27,
+          "total_active_hours": 307.02
+        },
+        {
+          "vehicle_type": "SUV",
+          "service_zone": "ZONE_CENTRAL",
+          "fleet_size": 15,
+          "total_trips": 542,
+          "trips_per_vehicle": 36.13,
+          "total_active_hours": 304.87
+        },
+        {
+          "vehicle_type": "SEDAN",
+          "service_zone": "ZONE_NORTH",
+          "fleet_size": 10,
+          "total_trips": 361,
+          "trips_per_vehicle": 36.1,
+          "total_active_hours": 205.86
+        },
+        {
+          "vehicle_type": "SUV",
+          "service_zone": "ZONE_NORTH",
+          "fleet_size": 13,
+          "total_trips": 469,
+          "trips_per_vehicle": 36.08,
+          "total_active_hours": 262.3
+        },
+        {
+          "vehicle_type": "SUV",
+          "service_zone": "ZONE_HARBOR",
+          "fleet_size": 13,
+          "total_trips": 466,
+          "trips_per_vehicle": 35.85,
+          "total_active_hours": 258.92
+        },
+        {
+          "vehicle_type": "EV_SEDAN",
+          "service_zone": "ZONE_HARBOR",
+          "fleet_size": 11,
+          "total_trips": 392,
+          "trips_per_vehicle": 35.64,
+          "total_active_hours": 217.63
+        },
+        {
+          "vehicle_type": "SUV",
+          "service_zone": "ZONE_SOUTH",
+          "fleet_size": 19,
+          "total_trips": 676,
+          "trips_per_vehicle": 35.58,
+          "total_active_hours": 371.82
+        },
+        {
+          "vehicle_type": "EV_SEDAN",
+          "service_zone": "ZONE_CENTRAL",
+          "fleet_size": 14,
+          "total_trips": 498,
+          "trips_per_vehicle": 35.57,
+          "total_active_hours": 269.63
+        },
+        {
+          "vehicle_type": "SEDAN",
+          "service_zone": "ZONE_CENTRAL",
+          "fleet_size": 14,
+          "total_trips": 498,
+          "trips_per_vehicle": 35.57,
+          "total_active_hours": 276.16
+        },
+        {
+          "vehicle_type": "SHUTTLE_VAN",
+          "service_zone": "ZONE_NORTH",
+          "fleet_size": 12,
+          "total_trips": 426,
+          "trips_per_vehicle": 35.5,
+          "total_active_hours": 238
+        },
+        {
+          "vehicle_type": "EV_SEDAN",
+          "service_zone": "ZONE_NORTH",
+          "fleet_size": 13,
+          "total_trips": 459,
+          "trips_per_vehicle": 35.31,
+          "total_active_hours": 253.44
+        },
+        {
+          "vehicle_type": "AUTO_EV",
+          "service_zone": "ZONE_WEST",
+          "fleet_size": 13,
+          "total_trips": 458,
+          "trips_per_vehicle": 35.23,
+          "total_active_hours": 252.14
+        }
+      ]
+    },
+    "Q4_cancellation_rate_by_channel_zone_stage": {
+      "title": "Cancellation rate by booking channel, zone and lifecycle stage (top 15)",
+      "row_count": 15,
+      "rows": [
+        {
+          "booking_channel": "MOBILE_APP",
+          "pickup_zone": "ZONE_AIRPORT",
+          "total_bookings": 747,
+          "cancelled_trips": 125,
+          "cancellation_rate_pct": 16.73,
+          "cancelled_at_arrived": 15,
+          "cancelled_before_arrival": 110
+        },
+        {
+          "booking_channel": "MOBILE_APP",
+          "pickup_zone": "ZONE_EAST",
+          "total_bookings": 649,
+          "cancelled_trips": 101,
+          "cancellation_rate_pct": 15.56,
+          "cancelled_at_arrived": 10,
+          "cancelled_before_arrival": 91
+        },
+        {
+          "booking_channel": "MOBILE_APP",
+          "pickup_zone": "ZONE_WEST",
+          "total_bookings": 562,
+          "cancelled_trips": 86,
+          "cancellation_rate_pct": 15.3,
+          "cancelled_at_arrived": 12,
+          "cancelled_before_arrival": 74
+        },
+        {
+          "booking_channel": "PARTNER_API",
+          "pickup_zone": "ZONE_WEST",
+          "total_bookings": 624,
+          "cancelled_trips": 94,
+          "cancellation_rate_pct": 15.06,
+          "cancelled_at_arrived": 13,
+          "cancelled_before_arrival": 81
+        },
+        {
+          "booking_channel": "PARTNER_API",
+          "pickup_zone": "ZONE_EAST",
+          "total_bookings": 605,
+          "cancelled_trips": 90,
+          "cancellation_rate_pct": 14.88,
+          "cancelled_at_arrived": 6,
+          "cancelled_before_arrival": 84
+        },
+        {
+          "booking_channel": "PARTNER_API",
+          "pickup_zone": "ZONE_NORTH",
+          "total_bookings": 663,
+          "cancelled_trips": 98,
+          "cancellation_rate_pct": 14.78,
+          "cancelled_at_arrived": 9,
+          "cancelled_before_arrival": 89
+        },
+        {
+          "booking_channel": "WEB",
+          "pickup_zone": "ZONE_CENTRAL",
+          "total_bookings": 1257,
+          "cancelled_trips": 185,
+          "cancellation_rate_pct": 14.72,
+          "cancelled_at_arrived": 17,
+          "cancelled_before_arrival": 168
+        },
+        {
+          "booking_channel": "PARTNER_API",
+          "pickup_zone": "ZONE_CENTRAL",
+          "total_bookings": 1219,
+          "cancelled_trips": 179,
+          "cancellation_rate_pct": 14.68,
+          "cancelled_at_arrived": 22,
+          "cancelled_before_arrival": 157
+        },
+        {
+          "booking_channel": "PARTNER_API",
+          "pickup_zone": "ZONE_HARBOR",
+          "total_bookings": 597,
+          "cancelled_trips": 86,
+          "cancellation_rate_pct": 14.41,
+          "cancelled_at_arrived": 19,
+          "cancelled_before_arrival": 67
+        },
+        {
+          "booking_channel": "WEB",
+          "pickup_zone": "ZONE_NORTH",
+          "total_bookings": 666,
+          "cancelled_trips": 95,
+          "cancellation_rate_pct": 14.26,
+          "cancelled_at_arrived": 11,
+          "cancelled_before_arrival": 84
+        },
+        {
+          "booking_channel": "WEB",
+          "pickup_zone": "ZONE_AIRPORT",
+          "total_bookings": 767,
+          "cancelled_trips": 109,
+          "cancellation_rate_pct": 14.21,
+          "cancelled_at_arrived": 12,
+          "cancelled_before_arrival": 97
+        },
+        {
+          "booking_channel": "KIOSK",
+          "pickup_zone": "ZONE_HARBOR",
+          "total_bookings": 588,
+          "cancelled_trips": 83,
+          "cancellation_rate_pct": 14.12,
+          "cancelled_at_arrived": 7,
+          "cancelled_before_arrival": 76
+        },
+        {
+          "booking_channel": "KIOSK",
+          "pickup_zone": "ZONE_WEST",
+          "total_bookings": 626,
+          "cancelled_trips": 88,
+          "cancellation_rate_pct": 14.06,
+          "cancelled_at_arrived": 11,
+          "cancelled_before_arrival": 77
+        },
+        {
+          "booking_channel": "KIOSK",
+          "pickup_zone": "ZONE_TECHPARK",
+          "total_bookings": 997,
+          "cancelled_trips": 140,
+          "cancellation_rate_pct": 14.04,
+          "cancelled_at_arrived": 14,
+          "cancelled_before_arrival": 126
+        },
+        {
+          "booking_channel": "WEB",
+          "pickup_zone": "ZONE_WEST",
+          "total_bookings": 634,
+          "cancelled_trips": 89,
+          "cancellation_rate_pct": 14.04,
+          "cancelled_at_arrived": 12,
+          "cancelled_before_arrival": 77
+        }
+      ]
+    },
+    "Q5_driver_activity_by_day": {
+      "title": "Driver activity and completed trips by business day",
+      "row_count": 9,
+      "rows": [
+        {
+          "business_date": "2026-12-28",
+          "driver_type": "FLEET_PARTNER",
+          "active_drivers": 240,
+          "total_trips": 2750,
+          "completed_trips": 2271,
+          "completed_per_driver": 9.46
+        },
+        {
+          "business_date": "2026-12-28",
+          "driver_type": "FULL_TIME",
+          "active_drivers": 240,
+          "total_trips": 2761,
+          "completed_trips": 2275,
+          "completed_per_driver": 9.48
+        },
+        {
+          "business_date": "2026-12-28",
+          "driver_type": "PART_TIME",
+          "active_drivers": 270,
+          "total_trips": 3111,
+          "completed_trips": 2615,
+          "completed_per_driver": 9.69
+        },
+        {
+          "business_date": "2026-12-29",
+          "driver_type": "FLEET_PARTNER",
+          "active_drivers": 240,
+          "total_trips": 2775,
+          "completed_trips": 2294,
+          "completed_per_driver": 9.56
+        },
+        {
+          "business_date": "2026-12-29",
+          "driver_type": "FULL_TIME",
+          "active_drivers": 240,
+          "total_trips": 2703,
+          "completed_trips": 2246,
+          "completed_per_driver": 9.36
+        },
+        {
+          "business_date": "2026-12-29",
+          "driver_type": "PART_TIME",
+          "active_drivers": 270,
+          "total_trips": 3045,
+          "completed_trips": 2538,
+          "completed_per_driver": 9.4
+        },
+        {
+          "business_date": "2026-12-30",
+          "driver_type": "FLEET_PARTNER",
+          "active_drivers": 240,
+          "total_trips": 2449,
+          "completed_trips": 2069,
+          "completed_per_driver": 8.62
+        },
+        {
+          "business_date": "2026-12-30",
+          "driver_type": "FULL_TIME",
+          "active_drivers": 240,
+          "total_trips": 2540,
+          "completed_trips": 2096,
+          "completed_per_driver": 8.73
+        },
+        {
+          "business_date": "2026-12-30",
+          "driver_type": "PART_TIME",
+          "active_drivers": 270,
+          "total_trips": 2866,
+          "completed_trips": 2375,
+          "completed_per_driver": 8.8
+        }
+      ]
+    },
+    "Q6_payment_reconciliation_and_net_revenue": {
+      "title": "Payment reconciliation and trusted net revenue by day and zone",
+      "row_count": 16,
+      "rows": [
+        {
+          "business_date": "2026-12-28",
+          "pickup_zone": "ZONE_CENTRAL",
+          "reconciled_trips": 1416,
+          "gross_expected_fare": 680538.63,
+          "captured_revenue": 673866.84,
+          "net_revenue": 680538.63
+        },
+        {
+          "business_date": "2026-12-28",
+          "pickup_zone": "ZONE_TECHPARK",
+          "reconciled_trips": 1218,
+          "gross_expected_fare": 589502.49,
+          "captured_revenue": 581071.56,
+          "net_revenue": 589502.49
+        },
+        {
+          "business_date": "2026-12-28",
+          "pickup_zone": "ZONE_AIRPORT",
+          "reconciled_trips": 883,
+          "gross_expected_fare": 568163.71,
+          "captured_revenue": 564838.43,
+          "net_revenue": 568163.71
+        },
+        {
+          "business_date": "2026-12-28",
+          "pickup_zone": "ZONE_SOUTH",
+          "reconciled_trips": 825,
+          "gross_expected_fare": 408518.29,
+          "captured_revenue": 403283.7,
+          "net_revenue": 408518.29
+        },
+        {
+          "business_date": "2026-12-28",
+          "pickup_zone": "ZONE_NORTH",
+          "reconciled_trips": 790,
+          "gross_expected_fare": 378504.31,
+          "captured_revenue": 373051.93,
+          "net_revenue": 378504.31
+        },
+        {
+          "business_date": "2026-12-28",
+          "pickup_zone": "ZONE_EAST",
+          "reconciled_trips": 710,
+          "gross_expected_fare": 346804.6,
+          "captured_revenue": 342859.36,
+          "net_revenue": 346804.6
+        },
+        {
+          "business_date": "2026-12-28",
+          "pickup_zone": "ZONE_WEST",
+          "reconciled_trips": 718,
+          "gross_expected_fare": 340484.04,
+          "captured_revenue": 337186.19,
+          "net_revenue": 340484.04
+        },
+        {
+          "business_date": "2026-12-28",
+          "pickup_zone": "ZONE_HARBOR",
+          "reconciled_trips": 665,
+          "gross_expected_fare": 327272.59,
+          "captured_revenue": 318811.64,
+          "net_revenue": 327272.59
+        },
+        {
+          "business_date": "2026-12-29",
+          "pickup_zone": "ZONE_CENTRAL",
+          "reconciled_trips": 1449,
+          "gross_expected_fare": 703950.88,
+          "captured_revenue": 696362.92,
+          "net_revenue": 703950.88
+        },
+        {
+          "business_date": "2026-12-29",
+          "pickup_zone": "ZONE_TECHPARK",
+          "reconciled_trips": 1193,
+          "gross_expected_fare": 575077.16,
+          "captured_revenue": 567541.09,
+          "net_revenue": 575077.16
+        },
+        {
+          "business_date": "2026-12-29",
+          "pickup_zone": "ZONE_AIRPORT",
+          "reconciled_trips": 829,
+          "gross_expected_fare": 543048.25,
+          "captured_revenue": 534450.56,
+          "net_revenue": 543048.25
+        },
+        {
+          "business_date": "2026-12-29",
+          "pickup_zone": "ZONE_SOUTH",
+          "reconciled_trips": 865,
+          "gross_expected_fare": 411465.23,
+          "captured_revenue": 407607.42,
+          "net_revenue": 411465.23
+        },
+        {
+          "business_date": "2026-12-29",
+          "pickup_zone": "ZONE_NORTH",
+          "reconciled_trips": 788,
+          "gross_expected_fare": 377085.93,
+          "captured_revenue": 373063.29,
+          "net_revenue": 377085.93
+        },
+        {
+          "business_date": "2026-12-29",
+          "pickup_zone": "ZONE_HARBOR",
+          "reconciled_trips": 701,
+          "gross_expected_fare": 332650.72,
+          "captured_revenue": 330828.21,
+          "net_revenue": 332650.72
+        },
+        {
+          "business_date": "2026-12-29",
+          "pickup_zone": "ZONE_EAST",
+          "reconciled_trips": 685,
+          "gross_expected_fare": 327840.83,
+          "captured_revenue": 324933.04,
+          "net_revenue": 327840.83
+        },
+        {
+          "business_date": "2026-12-29",
+          "pickup_zone": "ZONE_WEST",
+          "reconciled_trips": 668,
+          "gross_expected_fare": 312286.36,
+          "captured_revenue": 311428.28,
+          "net_revenue": 312286.36
+        }
+      ]
+    },
+    "Q7_gps_freshness_and_late_distribution": {
+      "title": "GPS event freshness and late-arrival distribution",
+      "row_count": 3,
+      "rows": [
+        {
+          "business_date": "2026-12-28",
+          "total_valid_pings": 18333,
+          "late_pings_gt_10m": 461,
+          "late_pct": 2.51,
+          "avg_lag_sec": 114,
+          "max_lag_sec": 3597,
+          "under_30s": 4301,
+          "s30_to_120": 13571,
+          "m2_to_10": 0,
+          "over_10m": 461
+        },
+        {
+          "business_date": "2026-12-29",
+          "total_valid_pings": 18422,
+          "late_pings_gt_10m": 427,
+          "late_pct": 2.32,
+          "avg_lag_sec": 109.5,
+          "max_lag_sec": 3599,
+          "under_30s": 4326,
+          "s30_to_120": 13669,
+          "m2_to_10": 0,
+          "over_10m": 427
+        },
+        {
+          "business_date": "2026-12-30",
+          "total_valid_pings": 17419,
+          "late_pings_gt_10m": 476,
+          "late_pct": 2.73,
+          "avg_lag_sec": 117.5,
+          "max_lag_sec": 3595,
+          "under_30s": 4126,
+          "s30_to_120": 12817,
+          "m2_to_10": 0,
+          "over_10m": 476
+        }
+      ]
+    },
+    "Q8_incident_severity_and_resolution_by_zone": {
+      "title": "Incident severity and resolution time by zone",
+      "row_count": 20,
+      "rows": [
+        {
+          "pickup_zone": "ZONE_AIRPORT",
+          "severity": "LOW",
+          "incident_count": 40,
+          "resolved_count": 29,
+          "avg_resolution_min": 12.28
+        },
+        {
+          "pickup_zone": "ZONE_AIRPORT",
+          "severity": "HIGH",
+          "incident_count": 38,
+          "resolved_count": 36,
+          "avg_resolution_min": 16.47
+        },
+        {
+          "pickup_zone": "ZONE_AIRPORT",
+          "severity": "CRITICAL",
+          "incident_count": 38,
+          "resolved_count": 34,
+          "avg_resolution_min": 27.12
+        },
+        {
+          "pickup_zone": "ZONE_AIRPORT",
+          "severity": "MEDIUM",
+          "incident_count": 25,
+          "resolved_count": 22,
+          "avg_resolution_min": 14.95
+        },
+        {
+          "pickup_zone": "ZONE_CENTRAL",
+          "severity": "LOW",
+          "incident_count": 66,
+          "resolved_count": 59,
+          "avg_resolution_min": 15.76
+        },
+        {
+          "pickup_zone": "ZONE_CENTRAL",
+          "severity": "CRITICAL",
+          "incident_count": 60,
+          "resolved_count": 46,
+          "avg_resolution_min": 25.91
+        },
+        {
+          "pickup_zone": "ZONE_CENTRAL",
+          "severity": "HIGH",
+          "incident_count": 59,
+          "resolved_count": 49,
+          "avg_resolution_min": 14.82
+        },
+        {
+          "pickup_zone": "ZONE_CENTRAL",
+          "severity": "MEDIUM",
+          "incident_count": 55,
+          "resolved_count": 46,
+          "avg_resolution_min": 13
+        },
+        {
+          "pickup_zone": "ZONE_EAST",
+          "severity": "LOW",
+          "incident_count": 36,
+          "resolved_count": 28,
+          "avg_resolution_min": 12.25
+        },
+        {
+          "pickup_zone": "ZONE_EAST",
+          "severity": "HIGH",
+          "incident_count": 34,
+          "resolved_count": 25,
+          "avg_resolution_min": 16.16
+        },
+        {
+          "pickup_zone": "ZONE_EAST",
+          "severity": "CRITICAL",
+          "incident_count": 29,
+          "resolved_count": 27,
+          "avg_resolution_min": 23.85
+        },
+        {
+          "pickup_zone": "ZONE_EAST",
+          "severity": "MEDIUM",
+          "incident_count": 27,
+          "resolved_count": 22,
+          "avg_resolution_min": 12.59
+        },
+        {
+          "pickup_zone": "ZONE_HARBOR",
+          "severity": "CRITICAL",
+          "incident_count": 34,
+          "resolved_count": 26,
+          "avg_resolution_min": 23.88
+        },
+        {
+          "pickup_zone": "ZONE_HARBOR",
+          "severity": "LOW",
+          "incident_count": 33,
+          "resolved_count": 22,
+          "avg_resolution_min": 17
+        },
+        {
+          "pickup_zone": "ZONE_HARBOR",
+          "severity": "MEDIUM",
+          "incident_count": 29,
+          "resolved_count": 22,
+          "avg_resolution_min": 14.64
+        },
+        {
+          "pickup_zone": "ZONE_HARBOR",
+          "severity": "HIGH",
+          "incident_count": 23,
+          "resolved_count": 18,
+          "avg_resolution_min": 12.61
+        },
+        {
+          "pickup_zone": "ZONE_NORTH",
+          "severity": "LOW",
+          "incident_count": 36,
+          "resolved_count": 29,
+          "avg_resolution_min": 13.03
+        },
+        {
+          "pickup_zone": "ZONE_NORTH",
+          "severity": "HIGH",
+          "incident_count": 34,
+          "resolved_count": 26,
+          "avg_resolution_min": 15.42
+        },
+        {
+          "pickup_zone": "ZONE_NORTH",
+          "severity": "CRITICAL",
+          "incident_count": 27,
+          "resolved_count": 20,
+          "avg_resolution_min": 20.7
+        },
+        {
+          "pickup_zone": "ZONE_NORTH",
+          "severity": "MEDIUM",
+          "incident_count": 17,
+          "resolved_count": 13,
+          "avg_resolution_min": 13.92
+        }
+      ]
+    },
+    "Q9_demand_supply_imbalance_by_zone": {
+      "title": "Zones with demand/supply imbalance",
+      "row_count": 8,
+      "rows": [
+        {
+          "zone": "ZONE_CENTRAL",
+          "demand_trips": 4916,
+          "active_vehicles": 74,
+          "demand_to_vehicle_ratio": 66.43,
+          "supply_status": "HIGH_SHORTAGE"
+        },
+        {
+          "zone": "ZONE_TECHPARK",
+          "demand_trips": 4132,
+          "active_vehicles": 76,
+          "demand_to_vehicle_ratio": 54.37,
+          "supply_status": "HIGH_SHORTAGE"
+        },
+        {
+          "zone": "ZONE_NORTH",
+          "demand_trips": 2702,
+          "active_vehicles": 57,
+          "demand_to_vehicle_ratio": 47.4,
+          "supply_status": "MODERATE_TIGHT"
+        },
+        {
+          "zone": "ZONE_AIRPORT",
+          "demand_trips": 3019,
+          "active_vehicles": 64,
+          "demand_to_vehicle_ratio": 47.17,
+          "supply_status": "MODERATE_TIGHT"
+        },
+        {
+          "zone": "ZONE_SOUTH",
+          "demand_trips": 2949,
+          "active_vehicles": 65,
+          "demand_to_vehicle_ratio": 45.37,
+          "supply_status": "MODERATE_TIGHT"
+        },
+        {
+          "zone": "ZONE_EAST",
+          "demand_trips": 2487,
+          "active_vehicles": 72,
+          "demand_to_vehicle_ratio": 34.54,
+          "supply_status": "BALANCED"
+        },
+        {
+          "zone": "ZONE_HARBOR",
+          "demand_trips": 2349,
+          "active_vehicles": 70,
+          "demand_to_vehicle_ratio": 33.56,
+          "supply_status": "BALANCED"
+        },
+        {
+          "zone": "ZONE_WEST",
+          "demand_trips": 2446,
+          "active_vehicles": 89,
+          "demand_to_vehicle_ratio": 27.48,
+          "supply_status": "BALANCED"
+        }
+      ]
+    },
+    "Q10_dq_and_freshness_scorecard": {
+      "title": "Operational data-quality and pipeline-freshness scorecard",
+      "row_count": 1,
+      "rows": [
+        {
+          "run_id": "RUN-1798612094163",
+          "batch_id": "BATCH-20261230-001",
+          "accepted_events": 114982,
+          "rejected_events": 1010,
+          "duplicate_events": 983,
+          "late_events": 1364,
+          "impossible_lifecycle_trips": 8,
+          "reconciled_paid": 20978,
+          "unpaid_trips": 279,
+          "partial_payments": 385,
+          "overpaid_trips": 137,
+          "duplicate_payments": 137,
+          "orphan_payments": 75,
+          "orphan_payment_pct": 0.34,
+          "duplicate_payment_pct": 0.63,
+          "unreconciled_amount_pct": 1.32,
+          "reconciliation_gate_status": "PASS",
+          "trusted_revenue_published": 1,
+          "evaluated_at": "2026-12-30T06:05:00.000Z"
+        }
+      ]
+    }
+  },
+  "cost_optimization": {
+    "gps_full_scan_rows": 54174,
+    "gps_full_scan_est_mb": 9.56,
+    "gps_partition_filtered_rows": 17419,
+    "gps_partition_filtered_est_mb": 3.07,
+    "gps_scan_reduction_pct": 67.85,
+    "trips_full_scan_rows": 25000,
+    "trips_partition_plus_cluster_rows": 1475,
+    "trips_scan_reduction_pct": 94.1,
+    "note": "Local simulation uses row counts × estimated BigQuery columnar bytes/row; actual BigQuery bytes processed captured via INFORMATION_SCHEMA.JOBS_BY_PROJECT or dry_run."
+  },
+  "iam_least_privilege_simulation": {
+    "simulated_role": "citypulse-analytics-sa (roles/bigquery.dataViewer on citypulse_mart only)",
+    "connection_mode": "READ_ONLY",
+    "can_read_approved_mart": true,
+    "can_modify_raw_layer": false,
+    "raw_modify_error": "attempt to write a readonly database",
+    "verdict": "PASS_LEAST_PRIVILEGE"
+  }
+}

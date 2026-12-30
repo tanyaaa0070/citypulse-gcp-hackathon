@@ -1,0 +1,94 @@
+{
+  "executed_at": "2026-12-30T06:28:17.197Z",
+  "total_drills": 6,
+  "passed": 6,
+  "failed": 0,
+  "drills": [
+    {
+      "id": "DRILL-01",
+      "name": "Duplicate Message Replay (3x)",
+      "status": "PASS",
+      "evidence": {
+        "replays_executed": 3,
+        "attempted_gps_inserts": 6,
+        "final_refined_gps_count": 2,
+        "attempted_payment_inserts": 3,
+        "final_refined_payment_count": 1,
+        "final_payment_total_amount": 250,
+        "inflated": false
+      }
+    },
+    {
+      "id": "DRILL-02",
+      "name": "Out-of-Order Trip Lifecycle Events",
+      "status": "PASS",
+      "evidence": {
+        "arrival_order": [
+          "COMPLETED",
+          "STARTED",
+          "BOOKED",
+          "DRIVER_ASSIGNED"
+        ],
+        "final_reconstructed_state": "COMPLETED",
+        "final_event_id": "EVT-D2-05",
+        "stale_events_blocked_from_overwrite": 3
+      }
+    },
+    {
+      "id": "DRILL-03",
+      "name": "Late GPS Event & Window Backfill",
+      "status": "PASS",
+      "evidence": {
+        "event_id": "GPS-LATE-001",
+        "allowed_lateness_minutes": 10,
+        "observed_lag_minutes": 35,
+        "flagged_as_late": true,
+        "target_window_start": "2026-12-30T09:00:00.000Z",
+        "gps_count_before": 5,
+        "gps_count_after_backfill": 6,
+        "avg_speed_after_backfill": 32
+      }
+    },
+    {
+      "id": "DRILL-04",
+      "name": "Poison Message Dead-Letter Isolation",
+      "status": "PASS",
+      "evidence": {
+        "total_messages": 3,
+        "valid_messages_processed": 1,
+        "poison_messages_quarantined": 2,
+        "dlq_rows_written": 2,
+        "reject_reasons": [
+          "MALFORMED_JSON",
+          "INVALID_COORDINATE_RANGE"
+        ]
+      }
+    },
+    {
+      "id": "DRILL-05",
+      "name": "Partial Load Recovery & Idempotent Mart Rerun",
+      "status": "PASS",
+      "evidence": {
+        "mart_rows_after_simulated_crash": 0,
+        "recovery_reruns_executed": 2,
+        "mart_rows_after_recovery": 1,
+        "net_revenue_after_recovery": 450,
+        "duplicates_introduced": false
+      }
+    },
+    {
+      "id": "DRILL-06",
+      "name": "Payment Mismatch Blocks Trusted Revenue Mart",
+      "status": "PASS",
+      "evidence": {
+        "total_payments": 13,
+        "injected_orphan_payments": 3,
+        "orphan_payment_pct": 23.08,
+        "critical_threshold_pct": 2,
+        "reconciliation_gate_status": "BLOCKED_CRITICAL_THRESHOLD",
+        "trusted_revenue_mart_published": false,
+        "rows_written_to_trusted_mart": 0
+      }
+    }
+  ]
+}
