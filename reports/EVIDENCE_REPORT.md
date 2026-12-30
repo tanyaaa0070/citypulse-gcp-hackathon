@@ -143,4 +143,24 @@ Verified live in **BigQuery Studio (Sandbox)** on **2026-12-30** — exact parit
 | Dataform | Dataform | Live repo `citypulse-dataform` & workspace `dev` in `us-central1` + `gcp/dataform/zone_demand_5min.sqlx` | `12` |
 | Processing | Dataflow / Apache Beam | **LIVE** streaming job `citypulse-gps-stream` (`JOB_ID: 2026-12-29_23_57_35-17669987923516375975`, `JOB_TYPE_STREAMING`, Pub/Sub → 5-min windowed GCS) + custom Beam pipeline `gcp/dataflow_pipeline.py` | `13` |
 
+## 9. Live GCP Screenshots Gallery
+
+### BigQuery Warehouse, Cost Optimization & Payment Reconciliation
+![01 BigQuery Datasets and Raw Tables](../screenshots/01_bq_datasets_and_raw_tables.png)
+![02 BigQuery Refined and Mart Build Success](../screenshots/02_bq_refined_and_mart_build_success.png)
+![03 BigQuery Full Scan 195.31 KB](../screenshots/03_bq_cost_full_scan_195kb.png)
+![04 BigQuery Partition and Cluster Filtered Scan](../screenshots/04_bq_cost_partition_cluster_filtered.png)
+![05 BigQuery Payment Reconciliation Scorecard](../screenshots/05_bq_payment_reconciliation_scorecard.png)
+![06 BigQuery Revenue Daily Trusted Mart](../screenshots/06_bq_revenue_daily_trusted.png)
+
+### Cloud Storage, Pub/Sub + DLQ, Cloud Workflows, IAM, Secret Manager, Logging, Dataform & Dataflow
+![07 GCP Resources Buckets PubSub IAM Secret](../screenshots/07_gcp_resources_buckets_pubsub_iam_secret.png)
+![08 GCP PubSub Live and IAM Grants](../screenshots/08_gcp_pubsub_live_and_iam_grants.png)
+![09 GCP Cloud Workflow Succeeded](../screenshots/09_gcp_cloud_workflow_succeeded.png)
+![10 GCP Cloud Storage All Files Live](../screenshots/10_gcp_cloud_storage_all_files_live.png)
+![11 GCP Cloud Logging Live](../screenshots/11_gcp_cloud_logging_live.png)
+![12 GCP Dataform Repo and Workspace Live](../screenshots/12_gcp_dataform_repo_and_workspace_live.png)
+![13 GCP Dataflow Streaming Job Live](../screenshots/13_gcp_dataflow_streaming_job_live.png)
+
+
 
